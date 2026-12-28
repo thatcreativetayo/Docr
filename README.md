@@ -58,3 +58,7 @@ This repository is the frontend application, not the complete Docr deployment. A
 ## License
 
 No license is declared in the current package manifest. Contact the repository owner before reuse or redistribution.
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the frontend/API boundary, component responsibilities, and local development notes.
